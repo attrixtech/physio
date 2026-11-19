@@ -22,12 +22,12 @@ class AuthTest extends TestCase
     {
         $user = User::create([
             'name' => 'Dr. Sanjeev Roy',
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'password' => Hash::make('admin123'),
         ]);
 
         $response = $this->post('/login', [
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'password' => 'admin123',
         ]);
 
@@ -39,12 +39,12 @@ class AuthTest extends TestCase
     {
         $user = User::create([
             'name' => 'Dr. Sanjeev Roy',
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'password' => Hash::make('admin123'),
         ]);
 
         $this->post('/login', [
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'password' => 'wrong-password',
         ]);
 
@@ -55,7 +55,7 @@ class AuthTest extends TestCase
     {
         $user = User::create([
             'name' => 'Dr. Sanjeev Roy',
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'password' => Hash::make('admin123'),
         ]);
 

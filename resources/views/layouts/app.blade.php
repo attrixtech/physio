@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'PhysioCare') - Physiotherapy &amp; Rehab Center</title>
+    <title>@yield('title', 'thrumble.physio') - Physiotherapy &amp; Rehab Center</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -63,8 +63,8 @@
                     </svg>
                 </div>
                 <div>
-                    <span class="text-lg font-black tracking-tight text-[#1F2C1E] flex items-center gap-1">
-                        Physio<span class="text-brand-600">Care</span>
+                    <span class="text-lg font-black tracking-tight text-[#1F2C1E] flex items-center">
+                        thrumble<span class="text-brand-600">.physio</span>
                     </span>
                     <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-700 -mt-1">Rehab &amp; Home EMR</span>
                 </div>
@@ -274,8 +274,12 @@
 
         <!-- Footer -->
         <footer class="bg-[#FDFCF9] border-t border-[#E6DFD3] py-4 px-6 text-xs text-[#7A8778] flex flex-col sm:flex-row justify-between items-center gap-2 mt-auto">
-            <div>PhysioCare Management Software &bull; Domiciliary Home Care &amp; Pay-Per-Session EMR</div>
-            <div>Sage Green &amp; Warm Ivory Clinical Palette</div>
+            <div>thrumble.physio &bull; Domiciliary Home Care &amp; Pay-Per-Session EMR</div>
+            <div>
+                Developed by <a href="https://www.attrixtech.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-700 hover:underline">Attrix Technologies</a>
+                &bull;
+                Marketing by <a href="https://www.infusionn.in" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-700 hover:underline">Infusionn Pvt. Ltd.</a>
+            </div>
         </footer>
 
     </div>

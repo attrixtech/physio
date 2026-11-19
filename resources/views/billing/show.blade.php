@@ -36,14 +36,14 @@
                         +
                     </div>
                     <span class="text-2xl font-black tracking-tight text-slate-900">
-                        Physio<span class="text-brand-600">Care</span>
+                        thrumble<span class="text-brand-600">.physio</span>
                     </span>
                 </div>
                 <p class="text-xs text-slate-500 mt-1 max-w-sm">
                     Center for Advanced Physiotherapy, Orthopedic Rehabilitation &amp; Domiciliary Home Care.
                 </p>
                 <div class="text-[11px] text-slate-400 mt-2 font-medium">
-                    Phone: +91 98765 43210 &bull; Email: billing@physiocare.local
+                    Phone: +91 98765 43210 &bull; Email: billing@thrumble.physio
                 </div>
             </div>
 

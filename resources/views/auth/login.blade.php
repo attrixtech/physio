@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - PhysioCare Clinic Management</title>
+    <title>Login - thrumble.physio Clinic Management</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -58,7 +58,7 @@
                 </svg>
             </div>
             <h1 class="text-2xl font-black tracking-tight text-[#1F2C1E]">
-                Physio<span class="text-brand-600">Care</span>
+                thrumble<span class="text-brand-600">.physio</span>
             </h1>
             <p class="text-xs font-semibold text-[#5C6B5A] uppercase tracking-wider">
                 Rehabilitation &amp; Domiciliary Home Care
@@ -99,7 +99,7 @@
 
                 <div>
                     <label class="block text-xs font-bold text-[#3C4A3A] mb-1">Email Address</label>
-                    <input type="email" name="email" id="emailInput" required value="{{ old('email', 'admin@physio.local') }}" class="w-full text-xs rounded-xl border border-[#E6DFD3] px-3.5 py-2.5 bg-ivory-100 focus:bg-white focus:ring-2 focus:ring-brand-500 focus:outline-hidden transition-colors" placeholder="doctor@physiocare.com">
+                    <input type="email" name="email" id="emailInput" required value="{{ old('email', 'admin@thrumble.physio') }}" class="w-full text-xs rounded-xl border border-[#E6DFD3] px-3.5 py-2.5 bg-ivory-100 focus:bg-white focus:ring-2 focus:ring-brand-500 focus:outline-hidden transition-colors" placeholder="doctor@thrumble.physio">
                 </div>
 
                 <div>
@@ -128,13 +128,13 @@
                     Demo Accounts (1-Click Fill)
                 </span>
                 <div class="grid grid-cols-3 gap-2 text-[11px]">
-                    <button type="button" onclick="fillDemo('admin@physio.local', 'admin123')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
+                    <button type="button" onclick="fillDemo('admin@thrumble.physio', 'admin123')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
                         👑 Admin
                     </button>
-                    <button type="button" onclick="fillDemo('rajesh.physio@physio.local', 'password')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
+                    <button type="button" onclick="fillDemo('rajesh@thrumble.physio', 'password')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
                         🩺 Doctor
                     </button>
-                    <button type="button" onclick="fillDemo('reception@physio.local', 'password')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
+                    <button type="button" onclick="fillDemo('reception@thrumble.physio', 'password')" class="p-2 rounded-xl bg-ivory-100 hover:bg-brand-100 hover:text-brand-800 border border-[#E6DFD3] text-[#3C4A3A] font-semibold text-center transition-colors">
                         📋 Front Desk
                     </button>
                 </div>
@@ -142,8 +142,13 @@
 
         </div>
 
-        <div class="text-center text-[11px] text-[#7A8778]">
-            Database: <span class="font-mono text-[#3C4A3A] font-bold">physio</span> &bull; Sage Green &amp; Ivory Theme
+        <div class="text-center text-[11px] text-[#7A8778] space-y-1">
+            <div>thrumble.physio &bull; Physiotherapy &amp; Rehabilitation EMR</div>
+            <div>
+                Developed by <a href="https://www.attrixtech.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-700 hover:underline">Attrix Technologies</a>
+                &bull;
+                Marketing by <a href="https://www.infusionn.in" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-700 hover:underline">Infusionn Pvt. Ltd.</a>
+            </div>
         </div>
 
     </div>

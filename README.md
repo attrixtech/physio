@@ -1,4 +1,4 @@
-# PhysioCare — Physiotherapy & Rehabilitation Center Management Software
+# thrumble.physio — Physiotherapy & Rehabilitation Center Management Software
 
 [![Laravel 11](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=flat&logo=laravel)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-8.2%20%7C%208.3-777BB4?style=flat&logo=php)](https://php.net)
@@ -62,9 +62,9 @@ The database seeder includes 3 ready-to-test accounts:
 
 | Role | Name | Email | Password | Access Scope |
 | :--- | :--- | :--- | :--- | :--- |
-| **Admin** | Dr. Sanjeev Roy (Director) | `admin@physio.local` | `admin123` | Complete clinic, financial & operational oversight |
-| **Therapist** | Dr. Rajesh Sharma (Doctor) | `rajesh.physio@physio.local` | `password` | Clinical EMR, schedule, sessions & exercises |
-| **Receptionist**| Kavita Das (Front Desk) | `reception@physio.local` | `password` | Patient registration, appointments & fee billing |
+| **Admin** | Dr. Sanjeev Roy (Director) | `admin@thrumble.physio` | `admin123` | Complete clinic, financial & operational oversight |
+| **Therapist** | Dr. Rajesh Sharma (Doctor) | `rajesh@thrumble.physio` | `password` | Clinical EMR, schedule, sessions & exercises |
+| **Receptionist**| Kavita Das (Front Desk) | `reception@thrumble.physio` | `password` | Patient registration, appointments & fee billing |
 
 ---
 
@@ -78,8 +78,8 @@ The database seeder includes 3 ready-to-test accounts:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/webotapp-academy/physio-therapy-software.git physio
-cd physio
+git clone <repository-url> thrumble-physio
+cd thrumble-physio
 ```
 
 ### 2. Install PHP Dependencies
@@ -161,6 +161,13 @@ packages (prepaid multi-session bundles, e.g. 10 sessions @ ₹5,000)
 exercises (exercise library, target body parts, instructions, precautions)
 equipment (clinic equipment & portable home-visit kits)
 ```
+
+---
+
+## Credits
+
+* **Development**: [Attrix Technologies](https://www.attrixtech.com)
+* **Marketing**: [Infusionn Pvt. Ltd.](https://www.infusionn.in)
 
 ---
 

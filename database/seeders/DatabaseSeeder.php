@@ -28,7 +28,7 @@ class DatabaseSeeder extends Seeder
     {
         // 1. Users & Staff
         $admin = User::firstOrCreate(
-            ['email' => 'admin@physio.local'],
+            ['email' => 'admin@thrumble.physio'],
             [
                 'name' => 'Dr. Sanjeev Roy (Director)',
                 'phone' => '+91 98765 43210',
@@ -39,7 +39,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $therapist1 = User::firstOrCreate(
-            ['email' => 'rajesh.physio@physio.local'],
+            ['email' => 'rajesh@thrumble.physio'],
             [
                 'name' => 'Dr. Rajesh Sharma',
                 'phone' => '+91 98111 22334',
@@ -65,7 +65,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $therapist2 = User::firstOrCreate(
-            ['email' => 'ananya.physio@physio.local'],
+            ['email' => 'ananya@thrumble.physio'],
             [
                 'name' => 'Dr. Ananya Sen',
                 'phone' => '+91 98222 33445',
@@ -91,7 +91,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $receptionist = User::firstOrCreate(
-            ['email' => 'reception@physio.local'],
+            ['email' => 'reception@thrumble.physio'],
             [
                 'name' => 'Kavita Das (Front Desk)',
                 'phone' => '+91 98333 44556',

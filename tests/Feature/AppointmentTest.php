@@ -40,7 +40,7 @@ class AppointmentTest extends TestCase
 
         $therapist = User::create([
             'name' => 'Dr. Sharma',
-            'email' => 'sharma@physio.local',
+            'email' => 'sharma@thrumble.physio',
             'phone' => '+91 97777 33333',
             'role' => 'therapist',
             'password' => Hash::make('password'),

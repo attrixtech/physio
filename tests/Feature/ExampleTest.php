@@ -21,7 +21,7 @@ class ExampleTest extends TestCase
     {
         $user = User::create([
             'name' => 'Dr. Test',
-            'email' => 'test@physio.local',
+            'email' => 'test@thrumble.physio',
             'role' => 'admin',
             'password' => Hash::make('password'),
         ]);

@@ -38,7 +38,7 @@ class BillingTest extends TestCase
 
         $therapist = User::create([
             'name' => 'Dr. Sen',
-            'email' => 'sen@physio.local',
+            'email' => 'sen@thrumble.physio',
             'phone' => '+91 95555 55555',
             'role' => 'therapist',
             'password' => Hash::make('password'),

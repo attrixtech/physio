@@ -15,7 +15,7 @@ class RoleAccessTest extends TestCase
     {
         $admin = User::create([
             'name' => 'Dr. Sanjeev Roy',
-            'email' => 'admin@physio.local',
+            'email' => 'admin@thrumble.physio',
             'role' => 'admin',
             'password' => Hash::make('admin123'),
         ]);
@@ -35,7 +35,7 @@ class RoleAccessTest extends TestCase
     {
         $therapist = User::create([
             'name' => 'Dr. Rajesh Sharma',
-            'email' => 'rajesh.physio@physio.local',
+            'email' => 'rajesh@thrumble.physio',
             'role' => 'therapist',
             'password' => Hash::make('password'),
         ]);
@@ -48,7 +48,7 @@ class RoleAccessTest extends TestCase
     {
         $therapist = User::create([
             'name' => 'Dr. Rajesh Sharma',
-            'email' => 'rajesh.physio@physio.local',
+            'email' => 'rajesh@thrumble.physio',
             'role' => 'therapist',
             'password' => Hash::make('password'),
         ]);
@@ -66,7 +66,7 @@ class RoleAccessTest extends TestCase
     {
         $receptionist = User::create([
             'name' => 'Kavita Das',
-            'email' => 'reception@physio.local',
+            'email' => 'reception@thrumble.physio',
             'role' => 'receptionist',
             'password' => Hash::make('password'),
         ]);
@@ -86,14 +86,14 @@ class RoleAccessTest extends TestCase
     {
         $therapist = User::create([
             'name' => 'Dr. Rajesh Sharma',
-            'email' => 'rajesh.physio@physio.local',
+            'email' => 'rajesh@thrumble.physio',
             'role' => 'therapist',
             'password' => Hash::make('password'),
         ]);
 
         $receptionist = User::create([
             'name' => 'Kavita Das',
-            'email' => 'reception@physio.local',
+            'email' => 'reception@thrumble.physio',
             'role' => 'receptionist',
             'password' => Hash::make('password'),
         ]);
